@@ -10,16 +10,16 @@ https://chick-n-spin.vercel.app/
 
 
 ### Team Members
-- Team Lead:Elda Rosy Pinheiro - SNM Institute of Management And Technology
-- Member 2:Anjith Bineesh - SNM Institute of Management And Technology
+- Team Lead: Elda Rosy Pinheiro - SNM Institute of Management And Technology
+- Member 2: Anjith Bineesh - SNM Institute of Management And Technology
 
 ### Project Description
 Chick N Pick is a playful web-based app that helps groups randomly decide who gets the most prized piece of mandhi the chicken chest. Enter participant names, set the number of chest pieces available, and let the app randomly spin to select the lucky winners.
 
-### The Problem (that doesn't exist)
+### The Problem 
 Sharing mandhi with friends always ends in a diplomatic crisis: who gets the juicy chest piece? Wars have started over less.
 
-### The Solution (that nobody asked for)
+### The Solution 
 An unnecessarily complex and animated randomizer that fairly assigns the best chicken parts — because your dinner table deserves justice (and drama).
 
 
@@ -29,7 +29,7 @@ For Software:
 - Languages: TypeScript, JavaScript
 - Frameworks: Next.js (App Router)
 - Libraries: Lucide React Icons, Tailwind CSS
-- Tools: Vercel (optional), VS Code
+- Tools: Vercel, VS Code
 
 For Hardware:
 None. Just your hungry hands and a browser.
@@ -37,7 +37,7 @@ None. Just your hungry hands and a browser.
 ### Project Documentation
 For Software:
 
-# Screenshots (Add at least 3)
+# Screenshots 
 https://drive.google.com/drive/folders/1NuPoj5pwwLLjh6CYMGiELMfQ-xdurUdO?usp=sharing
 
 # Diagrams
