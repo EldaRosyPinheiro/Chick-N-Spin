@@ -45,7 +45,7 @@ https://drive.google.com/file/d/1AwAP07EnmfqEtc6QYZXkkgTJdFxGLR34/view?usp=shari
 
 ### Project Demo
 # Video
-https://drive.google.com/file/d/1FnVVe_ao2G4VXS7fuTaKEx66H7Ap5bmy/view?usp=sharing
+[https://drive.google.com/file/d/1FnVVe_ao2G4VXS7fuTaKEx66H7Ap5bmy/view?usp=sharing](https://drive.google.com/file/d/1zfqosB6wVjK8rHyg7mcO5o4vdts3BT0f/view?usp=sharing)
 
 ## Team Contributions
 Elda Rosy Pinheiro: UI design, logic implementation, testing
