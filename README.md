@@ -38,10 +38,15 @@ None. Just your hungry hands and a browser.
 For Software:
 
 # Screenshots 
-https://drive.google.com/drive/folders/1NuPoj5pwwLLjh6CYMGiELMfQ-xdurUdO?usp=sharing
+[https://drive.google.com/drive/folders/1NuPoj5pwwLLjh6CYMGiELMfQ-xdurUdO?usp=sharing]
+(https://drive.google.com/file/d/1SBf-fFuvQjxVoRuK6SpSmMeKvoafEvJd/view?usp=sharing)
+
+https://drive.google.com/file/d/1ARIjgEnw3n9-UF3t_XfSD5XtoHdCajQV/view?usp=sharing
+
+https://drive.google.com/file/d/1wS2exYu2poguYTnuLmX3njLgwxER7eT3/view?usp=sharing
 
 # Diagrams
-https://drive.google.com/file/d/1AwAP07EnmfqEtc6QYZXkkgTJdFxGLR34/view?usp=sharing
+[https://drive.google.com/file/d/1AwAP07EnmfqEtc6QYZXkkgTJdFxGLR34/view?usp=sharing](https://drive.google.com/file/d/1g7Sy4Bq_xXCvpci1CaWEhGYZJQkraxWi/view?usp=sharing)
 
 ### Project Demo
 # Video
