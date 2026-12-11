@@ -45,11 +45,11 @@ https://drive.google.com/file/d/1ARIjgEnw3n9-UF3t_XfSD5XtoHdCajQV/view?usp=shari
 https://drive.google.com/file/d/1wS2exYu2poguYTnuLmX3njLgwxER7eT3/view?usp=sharing
 
 # Diagrams
-[https://drive.google.com/file/d/1AwAP07EnmfqEtc6QYZXkkgTJdFxGLR34/view?usp=sharing](https://drive.google.com/file/d/1g7Sy4Bq_xXCvpci1CaWEhGYZJQkraxWi/view?usp=sharing)
+https://drive.google.com/file/d/1g7Sy4Bq_xXCvpci1CaWEhGYZJQkraxWi/view?usp=sharing
 
 ### Project Demo
 # Video
-[https://drive.google.com/file/d/1FnVVe_ao2G4VXS7fuTaKEx66H7Ap5bmy/view?usp=sharing](https://drive.google.com/file/d/1zfqosB6wVjK8rHyg7mcO5o4vdts3BT0f/view?usp=sharing)
+https://drive.google.com/file/d/1zfqosB6wVjK8rHyg7mcO5o4vdts3BT0f/view?usp=sharing
 
 ## Team Contributions
 Elda Rosy Pinheiro: UI design, logic implementation, testing
