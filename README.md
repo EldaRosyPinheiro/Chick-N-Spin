@@ -38,8 +38,7 @@ None. Just your hungry hands and a browser.
 For Software:
 
 # Screenshots 
-[https://drive.google.com/drive/folders/1NuPoj5pwwLLjh6CYMGiELMfQ-xdurUdO?usp=sharing]
-(https://drive.google.com/file/d/1SBf-fFuvQjxVoRuK6SpSmMeKvoafEvJd/view?usp=sharing)
+https://drive.google.com/file/d/1SBf-fFuvQjxVoRuK6SpSmMeKvoafEvJd/view?usp=sharing
 
 https://drive.google.com/file/d/1ARIjgEnw3n9-UF3t_XfSD5XtoHdCajQV/view?usp=sharing
 
